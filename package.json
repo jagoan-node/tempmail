@@ -1,0 +1,16 @@
+{
+  "name": "tempmail-mynodes",
+  "version": "1.0.0",
+  "description": "Temporary Email Service - mail.mynodes.dev",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "smtp-server": "^3.13.0",
+    "mailparser": "^3.6.5",
+    "uuid": "^9.0.0",
+    "cors": "^2.8.5"
+  }
+}
